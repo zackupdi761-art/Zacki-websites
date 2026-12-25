@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zacki_3 | Official Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #06152e;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020b1b;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #08aaff;
+}
+
+.logo span {
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.avatar {
+  font-size: 90px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h1 span {
+  color: #08aaff;
+}
+
+.hero p {
+  color: #c6d5e9;
+  margin: 18px;
+  font-size: 18px;
+}
+
+button {
+  background: #08aaff;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+}
+
+section {
+  padding: 45px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #08aaff;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #102544;
+  padding: 25px;
+  margin: 15px auto;
+  border-radius: 15px;
+  max-width: 500px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020b1b;
+  color: #aabbcc;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #008cff, #06152e);
+  border: 4px solid #08aaff;
+  box-shadow: 0 0 25px #008cff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-circle {
+  font-size: 45px;
+}
+
+.avatar span {
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+} .skill-card {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.skill-card h3 {
+  margin-bottom: 12px;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #263b5c;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  background: #08aaff;
+  border-radius: 20px;
+}
+
+.skill-card p {
+  text-align: right;
+  color: #08aaff;
+  margin-top: 6px;
+}</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👑 Zacki<span>_3</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="avatar">
+  <img class="avatar-circle" src="Profile.png" alt="Profile photo">
+  <span>Z3</span>
+  </div>
+  <h1>HELLO, I'M <span>ZACKI_3</span></h1>
+  <p>Discover my world.</p>
+  <button onclick="location.href='#about'">
+    About Me →
+  </button>
+</div>
+
+<section id="about">
+  <h2>ABOUT ME</h2>
+  <div class="card">
+    Welcome to my personal website.
+    I am Zacki_3. This is my world,
+    my creativity and my journey.
+  </div>
+</section>
+
+
+<section id="skills">
+  <h2>MY SKILLS</h2>
+
+  <div class="card skill-card">
+    <h3>💻 Web Development</h3>
+    <div class="progress">
+      <div style="width:95%"></div>
+    </div>
+    <p>95%</p>
+  </div>
+
+  <div class="card skill-card">
+    <h3>🎬 Video Editing</h3>
+    <div class="progress">
+      <div style="width:90%"></div>
+    </div>
+    <p>90%</p>
+  </div>
+
+  <div class="card skill-card">
+    <h3>⚽ Football Knowledge</h3>
+    <div class="progress">
+      <div style="width:92%"></div>
+    </div>
+    <p>92%</p>
+  </div>
+
+  <div class="card skill-card">
+    <h3>💡 Creativity</h3>
+    <div class="progress">
+      <div style="width:96%"></div>
+    </div>
+    <p>96%</p>
+  </div>
+</section>
+<section id="projects">
+  <h2>MY PROJECTS</h2>
+
+  <div class="card">
+    <h3>🌐 My First Website</h3>
+    <p>My personal website built with HTML and CSS.</p>
+  </div>
+
+  <div class="card">
+    <h3>🎬 AI Video Projects</h3>
+    <p>Creating realistic AI videos and stories.</p>
+  </div>
+
+  <div class="card">
+    <h3>📱 Zavior App</h3>
+    <p>My own social media application project.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>CONTACT ME</h2>
+
+  <div class="card">
+    <h3>📩 Let's Connect!</h3>
+    <p>Thank you for visiting my website.</p>
+    <p>Feel free to contact me.</p>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zackupdi761@gmail.com"
+   target="_blank" rel="noopener">
+  <button>Send Me Email ✉️</button>
+    </a>
+  </div>
+</section>
+<footer>
+  © 2026 Zacki_3. All Rights Reserved.
+</footer>
+
+</body>
+</html>
